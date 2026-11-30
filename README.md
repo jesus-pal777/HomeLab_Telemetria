@@ -17,8 +17,8 @@ Proyecto End-to-End sobre un Data Lake con **Arquitectura Medallion**, diseñado
 
 
 ## Ventaja de negocio
-1. **Toma de decisiones basada en datos: ** Con la simulación se permite validar métricas de flota vehicular como lo son patrones de viaje, consumo energético, rentabilidad así como la inversión realizada logrando la optimización operativa.
-2. ** Eficiencia de costos y almacenamiento:** Con la estructuración en capas así como la compactación de los archivos en formato parquet se optimiza el espacio de almacenamiento (ya sea local o en cloud) lo cual se traduce en reducción de costo de infraestructura así como agilizando consultas analíticas requeridas por el usuario.
+1. **Toma de decisiones basada en datos:** Con la simulación se permite validar métricas de flota vehicular como lo son patrones de viaje, consumo energético, rentabilidad así como la inversión realizada logrando la optimización operativa.
+2. **Eficiencia de costos y almacenamiento:** Con la estructuración en capas así como la compactación de los archivos en formato parquet se optimiza el espacio de almacenamiento (ya sea local o en cloud) lo cual se traduce en reducción de costo de infraestructura así como agilizando consultas analíticas requeridas por el usuario.
 
 
 ## Flujo de Datos
